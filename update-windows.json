@@ -1,7 +1,7 @@
 ﻿{
-    "latest_version_code":  4,
+    "latest_version_code":  5,
     "is_critical_update":  false,
-    "latest_version_name":  "1.2.1",
-    "update_url":  "https://github.com/insaneboy543210-star/livexo-updates/releases/download/v1.2.1/LiveXO-v1.2.1-Windows-Setup.exe",
-    "update_changelog":  "Fixed Windows native mpv blank/black screen rendering (removed Chromium --wid overlay, added DPI-scaled geometry \u0026 z-order sync), improved ClearKey \u003c-\u003e mpv server switching \u0026 fast HTTP 4xx failover."
+    "latest_version_name":  "1.2.2",
+    "update_url":  "https://github.com/insaneboy543210-star/livexo-updates/releases/download/v1.2.2/LiveXO-v1.2.2-Windows-Setup.exe",
+    "update_changelog":  "Fixed Windows blank screen \u0026 server playback: restores rock-solid in-window LiveXO player with direct CDN streaming, KNOWN_CLEAR_KEYS DRM, multi-UA IPTV rotation, dead-variant pruning, Tapmad/Sony/AllInOne headers, and fast server switching inside NSIS Setup installer."
 }
