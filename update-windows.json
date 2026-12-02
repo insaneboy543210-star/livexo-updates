@@ -1,7 +1,7 @@
 ﻿{
-    "latest_version_code":  3,
+    "latest_version_code":  4,
     "is_critical_update":  false,
-    "latest_version_name":  "1.2.0",
-    "update_url":  "https://github.com/insaneboy543210-star/livexo-updates/releases/download/v1.2.0/LiveXO-v1.2.0-Windows-Setup.exe",
-    "update_changelog":  "Native IPTV engine (mpv/FFmpeg on Windows + ExoPlayer max bitrate/multi-language audio \u0026 redirect probing on Android), traditional Windows Setup installer, and auto-update support."
+    "latest_version_name":  "1.2.1",
+    "update_url":  "https://github.com/insaneboy543210-star/livexo-updates/releases/download/v1.2.1/LiveXO-v1.2.1-Windows-Setup.exe",
+    "update_changelog":  "Fixed Windows native mpv blank/black screen rendering (removed Chromium --wid overlay, added DPI-scaled geometry \u0026 z-order sync), improved ClearKey \u003c-\u003e mpv server switching \u0026 fast HTTP 4xx failover."
 }
